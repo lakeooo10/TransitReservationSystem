@@ -31,9 +31,4 @@ This program implements a reservation system for buses, trains, and airplanes. U
 ## Demo Video Link
 https://mediaspace.umn.edu/media/t/1_jscgf9w2 
 
-
-## How to Run
-1. Navigate to `src` folder:
-   ```bash
-   cd src
 # Capstone_project
