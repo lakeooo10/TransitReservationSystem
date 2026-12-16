@@ -29,7 +29,7 @@ This program implements a reservation system for buses, trains, and airplanes. U
 - Seats cannot be automatically searched by customer name.
 
 ## Demo Video Link
-
+https://mediaspace.umn.edu/media/t/1_jscgf9w2 
 
 
 ## How to Run
